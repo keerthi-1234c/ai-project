@@ -1,0 +1,4 @@
+project_id = "wfwemtclcfxennzevyvj"
+
+[functions.interview-assistant]
+verify_jwt = true
